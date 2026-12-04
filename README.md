@@ -5,9 +5,9 @@
 **C9 STRATOSLING** is a fast-paced, 90-second kinetic tether-slingshot sky-ascent arcade game designed specifically for esports expo booths (GDC, LCS/Worlds fan zones, and browser leaderboards). Latch energy tethers onto floating **Sky-Anchors**, time your release inside the **Gold Tangent Arc** for high-velocity **Perfect Slings**, thread **Slipstream Gates**, and unleash **Jet-Burst Overdrive** to shatter Storm Cells during the electric **15-second Clutch Time (2× Score)** finale.
 
 ## Live Demo & Video
-- **Playable Web Demo:** `[ADD GITHUB PAGES URL AFTER DEPLOYMENT]`
+- **Playable Web Demo:** https://gugekang96-cloud.github.io/c9-stratosling/
 - **Instant Local Play (Zero Build):** Open `demo/index.html` directly in Chrome / Edge / Firefox.
-- **3-Minute Demo Video (YouTube):** `[ADD PUBLIC YOUTUBE URL]`
+- **3-Minute Demo Video (YouTube):** `[ADD PUBLIC YOUTUBE URL AFTER RECORDING]`
 
 ---
 

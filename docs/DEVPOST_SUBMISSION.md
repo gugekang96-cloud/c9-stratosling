@@ -57,6 +57,6 @@ Combining JetBrains' strict static analysis with Junie's multi-file reasoning tu
 `typescript`, `html5-canvas`, `vite`, `vitest`, `web-audio-api`, `jetbrains-ide`, `junie`, `github-pages`
 
 ## Links to Fill Before Submitting
-- **Public GitHub Repo:** `[FILL_GITHUB_REPO_URL]`
-- **Live Playable Demo:** `[FILL_GITHUB_PAGES_URL]`
-- **Public YouTube Demo Video (≤3 min):** `[FILL_YOUTUBE_URL]`
+- **Public GitHub Repo:** https://github.com/gugekang96-cloud/c9-stratosling
+- **Live Playable Demo:** https://gugekang96-cloud.github.io/c9-stratosling/
+- **Public YouTube Demo Video (≤3 min):** `[FILL_YOUTUBE_URL_AFTER_RECORDING]`
