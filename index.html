@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C9 STRATOSLING — Cloud9 × JetBrains Expo Mini-Game</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" width="960" height="640"></canvas>
+
+      <div id="menu-overlay" class="overlay">
+        <div class="menu-grid">
+          <div class="panel">
+            <div class="badge">Cloud9 × JetBrains • Sky's The Limit</div>
+            <h1>C9 STRATOSLING</h1>
+            <p class="subtitle">
+              Latch energy tethers onto Sky-Anchors, release on the <strong>Gold Tangent Arc</strong> for Perfect Slings, and ignite <strong>Jet-Burst Overdrive</strong> to shatter storm cells before the 90-second booth clock hits zero.
+            </p>
+            <div class="controls-list">
+              <div class="control-row"><span class="kbd">HOLD CLICK / SPACE</span><span>Latch &amp; orbit Sky-Anchor → Release on Gold!</span></div>
+              <div class="control-row"><span class="kbd">A / D or MOUSE</span><span>Steer mid-air through Slipstream Gates</span></div>
+              <div class="control-row"><span class="kbd">R-CLICK / SHIFT</span><span>Ignite Jet-Burst Overdrive (at 100%)</span></div>
+            </div>
+            <div class="mode-row">
+              <button id="mode-blitz" class="btn btn-mode active" type="button">EXPO BLITZ (90s)</button>
+              <button id="mode-endless" class="btn btn-mode" type="button">ENDLESS CLUTCH</button>
+            </div>
+            <button id="btn-play" class="btn btn-primary" type="button">LAUNCH MISSION</button>
+          </div>
+
+          <div class="panel">
+            <div class="board-title">🏆 Expo Booth Leaderboard</div>
+            <ul id="board-list" class="board-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="pause-overlay" class="overlay hidden">
+        <div class="panel gameover-card">
+          <div class="badge">Paused</div>
+          <h1>MISSION PAUSED</h1>
+          <div class="action-row">
+            <button id="btn-resume" class="btn btn-primary" style="width:auto" type="button">RESUME</button>
+            <button id="btn-pause-menu" class="btn btn-secondary" type="button">MAIN MENU</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="gameover-overlay" class="overlay hidden">
+        <div class="panel gameover-card">
+          <div class="badge">Match Summary • Sky's The Limit</div>
+          <div id="go-grade" class="grade-big">S</div>
+          <div class="stats-grid">
+            <div class="stat-box"><div class="stat-label">Final Score</div><div id="go-score" class="stat-val">0</div></div>
+            <div class="stat-box"><div class="stat-label">Peak Altitude</div><div id="go-alt" class="stat-val">0m</div></div>
+            <div class="stat-box"><div class="stat-label">Max Combo</div><div id="go-combo" class="stat-val">x1</div></div>
+            <div class="stat-box"><div class="stat-label">Perfect Slings</div><div id="go-perfect" class="stat-val">0%</div></div>
+            <div class="stat-box"><div class="stat-label">Storm Shatters</div><div id="go-shatter" class="stat-val">0</div></div>
+            <div class="stat-box"><div class="stat-label">Gates Cleared</div><div id="go-gates" class="stat-val">0</div></div>
+          </div>
+          <div class="submit-row">
+            <input id="tag-input" class="tag-input" maxlength="10" placeholder="ENTER GAMERTAG (e.g. C9_ACE)" />
+            <button id="btn-save-score" class="btn btn-secondary" type="button">POST SCORE</button>
+          </div>
+          <div class="action-row">
+            <button id="btn-rematch" class="btn btn-primary" style="width:auto" type="button">REMATCH (R)</button>
+            <button id="btn-over-menu" class="btn btn-secondary" type="button">LEADERBOARD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-hint">[P] Pause • [R] Quick Restart • [M] Mute</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

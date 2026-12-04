@@ -1,0 +1,12 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NOTE FOR CLOUD9 x JETBRAINS HACKATHON JUDGES:
+# .idea/, .junie/, and .air/ are intentionally NOT ignored so JetBrains tool usage
+# artifacts remain transparent and verifiable in the repository.
